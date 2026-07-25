@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>Venom Tattoo</title>
+  <meta name="description" content="Venom Tattoo — Sri Lanka's Underground Tattoo Culture" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#" class="navbar-brand">
+        <img src="assets/logo/venom_logo_nobg.png" alt="Venom Tattoo" class="navbar-logo" />
+        <span class="navbar-title">Venom <span class="gold-gradient-text">LK</span></span>
+      </a>
+      <div class="navbar-links">
+        <a href="#about" class="navbar-link">Ethos</a>
+        <a href="#gallery" class="navbar-link">Ink</a>
+        <a href="#services" class="navbar-link">Disciplines</a>
+        <a href="#artists" class="navbar-link">Architects</a>
+      </div>
+      <a href="#book" class="navbar-cta">Book Session</a>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-radial"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <div class="hero-logo-wrap fade-in-scale">
+        <img src="assets/logo/venom_logo_nobg.png" alt="Venom Tattoo Logo" class="hero-logo" />
+      </div>
+      <p class="hero-eyebrow fade-in-up delay-1">Sri Lanka's Underground Tattoo Culture</p>
+      <h1 class="hero-title fade-in-scale delay-2">
+        <span class="block silver-gradient-text">Venom</span>
+        <span class="block silver-gradient-text">Tattoo</span>
+      </h1>
+      <div class="hero-cta-wrap fade-in-up delay-3">
+        <a href="#book" class="hero-cta">
+          <span class="hero-cta-bg"></span>
+          <span class="hero-cta-text">Surrender Your Skin</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll fade-in delay-4">
+      <span class="hero-scroll-label">Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="about noise-bg">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="reveal">
+            <h2 class="about-heading">
+              Not Gallery Decoration.<br />
+              <span class="text-primary">Raw Power.</span>
+            </h2>
+          </div>
+          <div class="reveal delay-2 about-copy">
+            <p>Venom Tattoo isn't for those who want safe, flash art. It's for people who want ink that commands attention. Born in the shadows of Sri Lanka's underground, we distill raw artistic energy into precise, permanent execution.</p>
+            <p>We believe in dangerous elegance. Controlled, meticulous darkness. Every piece we craft is a testament to the fact that beautiful things can have a venomous edge.</p>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="about-box">
+            <div class="about-box-radial"></div>
+            <div class="about-box-watermark">VNM</div>
+            <div class="about-box-ring">
+              <div class="about-box-ring-inner"></div>
+            </div>
+          </div>
+          <div class="about-box-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Gallery ===== -->
+  <section id="gallery" class="gallery noise-bg">
+    <div class="container">
+      <div class="gallery-header reveal">
+        <div>
+          <h2 class="section-heading">The <span class="text-primary">Venom</span></h2>
+          <p class="section-sub">Our portfolio. Visceral ink executed with lethal precision.</p>
+        </div>
+        <a href="#book" class="text-link">Book a piece</a>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img src="assets/tattoos/tattoo-1-realism.jpg" alt="Black &amp; Grey Realism" />
+          <div class="gallery-overlay">
+            <span class="gallery-style">Skull &amp; Raven</span>
+            <h3 class="gallery-title">Black &amp; Grey Realism</h3>
+          </div>
+        </div>
+        <div class="gallery-item reveal delay-1">
+          <img src="assets/tattoos/tattoo-2-fineline.jpg" alt="Fine Line" />
+          <div class="gallery-overlay">
+            <span class="gallery-style">Snake &amp; Rose</span>
+            <h3 class="gallery-title">Fine Line</h3>
+          </div>
+        </div>
+        <div class="gallery-item reveal delay-2">
+          <img src="assets/tattoos/tattoo-3-neotrad.jpg" alt="Neo-Traditional" />
+          <div class="gallery-overlay">
+            <span class="gallery-style">Wolf Head</span>
+            <h3 class="gallery-title">Neo-Traditional</h3>
+          </div>
+        </div>
+        <div class="gallery-item reveal delay-3">
+          <img src="assets/tattoos/tattoo-4-japanese.jpg" alt="Japanese" />
+          <div class="gallery-overlay">
+            <span class="gallery-style">Hannya Mask</span>
+            <h3 class="gallery-title">Japanese</h3>
+          </div>
+        </div>
+        <div class="gallery-item reveal">
+          <img src="assets/tattoos/tattoo-5-realism-2.jpg" alt="Black &amp; Grey Realism" />
+          <div class="gallery-overlay">
+            <span class="gallery-style">Gothic Window</span>
+            <h3 class="gallery-title">Black &amp; Grey Realism</h3>
+          </div>
+        </div>
+        <div class="gallery-item reveal delay-1">
+          <img src="assets/tattoos/tattoo-6-fineline-2.jpg" alt="Fine Line" />
+          <div class="gallery-overlay">
+            <span class="gallery-style">Dagger &amp; Heart</span>
+            <h3 class="gallery-title">Fine Line</h3>
+          </div>
+        </div>
+        <div class="gallery-item reveal delay-2">
+          <img src="assets/tattoos/tattoo-7-surrealism.jpg" alt="Dark Surrealism" />
+          <div class="gallery-overlay">
+            <span class="gallery-style">Spider Lily</span>
+            <h3 class="gallery-title">Dark Surrealism</h3>
+          </div>
+        </div>
+        <div class="gallery-item reveal delay-3">
+          <img src="assets/tattoos/tattoo-8-blackwork.jpg" alt="Blackwork" />
+          <div class="gallery-overlay">
+            <span class="gallery-style">Geometric Mandala</span>
+            <h3 class="gallery-title">Blackwork</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services" class="services noise-bg">
+    <div class="container">
+      <div class="services-header reveal">
+        <h2 class="section-heading">Our <span class="text-primary">Disciplines</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-glow"></div>
+          <div class="service-content">
+            <span class="service-index">01</span>
+            <h3 class="service-title">Custom Tattoos</h3>
+            <p class="service-desc">Bespoke designs tailored to your anatomy and vision. We do not copy.</p>
+          </div>
+        </div>
+        <div class="service-card reveal delay-1">
+          <div class="service-glow"></div>
+          <div class="service-content">
+            <span class="service-index">02</span>
+            <h3 class="service-title">Black &amp; Grey Realism</h3>
+            <p class="service-desc">Photorealistic textures, deep shadows, and masterful gradients.</p>
+          </div>
+        </div>
+        <div class="service-card reveal delay-2">
+          <div class="service-glow"></div>
+          <div class="service-content">
+            <span class="service-index">03</span>
+            <h3 class="service-title">Fine Line</h3>
+            <p class="service-desc">Micro-realism and elegant precision. Sharp, flawless, minimal.</p>
+          </div>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-glow"></div>
+          <div class="service-content">
+            <span class="service-index">04</span>
+            <h3 class="service-title">Neo-Traditional</h3>
+            <p class="service-desc">Bold lines, solid black, and deep blood-red accents.</p>
+          </div>
+        </div>
+        <div class="service-card reveal delay-1">
+          <div class="service-glow"></div>
+          <div class="service-content">
+            <span class="service-index">05</span>
+            <h3 class="service-title">Japanese Style</h3>
+            <p class="service-desc">Classic motifs with a high-contrast, modern dark edge.</p>
+          </div>
+        </div>
+        <div class="service-card reveal delay-2">
+          <div class="service-glow"></div>
+          <div class="service-content">
+            <span class="service-index">06</span>
+            <h3 class="service-title">Tattoo Touch-ups</h3>
+            <p class="service-desc">Breathing venom back into old, faded, or poorly executed ink.</p>
+          </div>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-glow"></div>
+          <div class="service-content">
+            <span class="service-index">07</span>
+            <h3 class="service-title">Piercing</h3>
+            <p class="service-desc">Surgical precision. Titanium hardware. Perfect placement.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Artists ===== -->
+  <section id="artists" class="artists noise-bg">
+    <div class="container">
+      <div class="artists-header reveal">
+        <h2 class="section-heading">The <span class="text-primary">Architects</span></h2>
+        <p class="section-sub center">The hands behind the venom. Masters of their craft, forging permanent art in blood and black ink.</p>
+      </div>
+
+      <div class="artists-grid">
+        <div class="artist-card reveal">
+          <div class="artist-image-wrap">
+            <img src="assets/artists/artist-1.jpg" alt="Kael" />
+            <div class="artist-gradient"></div>
+            <div class="artist-info">
+              <div class="artist-line"></div>
+              <h3 class="artist-name">Kael</h3>
+              <p class="artist-role">Founder &amp; Lead Artist</p>
+            </div>
+          </div>
+          <div class="artist-specialty">
+            <span class="artist-specialty-label">Specialty</span>
+            Black &amp; Grey Realism, Blackwork
+          </div>
+        </div>
+
+        <div class="artist-card reveal delay-2">
+          <div class="artist-image-wrap">
+            <img src="assets/artists/artist-2.jpg" alt="Nia" />
+            <div class="artist-gradient"></div>
+            <div class="artist-info">
+              <div class="artist-line"></div>
+              <h3 class="artist-name">Nia</h3>
+              <p class="artist-role">Resident Artist</p>
+            </div>
+          </div>
+          <div class="artist-specialty">
+            <span class="artist-specialty-label">Specialty</span>
+            Fine Line, Dark Surrealism
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="testimonials noise-bg">
+    <div class="testimonials-glow"></div>
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <h2 class="section-heading faded">Blood <span class="text-white">&amp;</span> Ink</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-quote">&rdquo;</div>
+          <p class="testimonial-text">Kael understood exactly what I wanted before I even finished explaining it. The realism work on my forearm is beyond anything I imagined.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-line"></div>
+            <span>Dilshan R.</span>
+          </div>
+        </div>
+        <div class="testimonial-card reveal delay-2">
+          <div class="testimonial-quote">&rdquo;</div>
+          <p class="testimonial-text">The studio itself sets the tone the moment you walk in. Dark, precise, professional. Nia's fine line work healed perfectly.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-line"></div>
+            <span>Amaya K.</span>
+          </div>
+        </div>
+        <div class="testimonial-card reveal delay-3">
+          <div class="testimonial-quote">&rdquo;</div>
+          <p class="testimonial-text">Sri Lanka's best-kept secret. I've traveled for tattoos before, but Venom is on another level entirely.</p>
+          <div class="testimonial-author">
+            <div class="testimonial-line"></div>
+            <span>Ruwan P.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Booking ===== -->
+  <section id="book" class="booking noise-bg">
+    <div class="container container-narrow">
+      <div class="booking-header reveal">
+        <h2 class="section-heading">Claim Your <span class="text-primary">Needle</span></h2>
+        <p class="section-sub center">Sessions are limited. We review every request. If your concept aligns with our dark aesthetic, we will contact you to solidify the details.</p>
+      </div>
+
+      <div class="booking-form-wrap reveal delay-2">
+        <div class="corner corner-tl"></div>
+        <div class="corner corner-tr"></div>
+        <div class="corner corner-bl"></div>
+        <div class="corner corner-br"></div>
+
+        <form id="booking-form" class="booking-form">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required placeholder="John Doe" />
+            </div>
+            <div class="form-field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="john@example.com" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="preferredArtist">Preferred Artist</label>
+              <select id="preferredArtist" name="preferredArtist">
+                <option value="">Any Artist</option>
+                <option value="Kael">Kael</option>
+                <option value="Nia">Nia</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="preferredDate">Preferred Date (Approx)</label>
+              <input type="date" id="preferredDate" name="preferredDate" />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="concept">Tattoo Concept / Placement</label>
+            <textarea id="concept" name="concept" required rows="4" placeholder="Describe your vision in detail..."></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="submit-btn">
+              <span class="submit-btn-bg"></span>
+              <span class="submit-btn-text">Submit Request</span>
+            </button>
+          </div>
+        </form>
+
+        <div id="booking-success" class="booking-success hidden">
+          <div class="success-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <h3>Request Received</h3>
+          <p>The venom is in your veins now. We will review your concept and reach out within 48 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer noise-bg">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>Venom Tattoo</h3>
+          <p>Sri Lanka's Darkest Ink</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://instagram.com/venom_tattoo_lk" target="_blank" rel="noopener noreferrer">
+            <span class="footer-link-line"></span>
+            @venom_tattoo_lk
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Venom Tattoo Studio. All rights reserved.</p>
+        <p>Design by Replit Agent</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
