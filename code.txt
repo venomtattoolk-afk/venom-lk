@@ -1,0 +1,8 @@
+
+deployment id 
+
+AKfycby4r8xXPYH10NIB64NmVVcrsS0Il3L-uqNN6nFDqcIOng2rhBF5318ZzOi6l7hThz7hcA
+
+web app url 
+
+https://script.google.com/macros/s/AKfycby4r8xXPYH10NIB64NmVVcrsS0Il3L-uqNN6nFDqcIOng2rhBF5318ZzOi6l7hThz7hcA/exec
