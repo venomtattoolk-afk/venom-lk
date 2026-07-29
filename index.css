@@ -20,12 +20,19 @@
         <span class="navbar-title">Venom <span class="gold-gradient-text">LK</span></span>
       </a>
       <div class="navbar-links">
-        <a href="#about" class="navbar-link">Ethos</a>
-        <a href="#gallery" class="navbar-link">Ink</a>
-        <a href="#services" class="navbar-link">Disciplines</a>
-        <a href="#artists" class="navbar-link">Architects</a>
+        <a href="#about" class="navbar-link" data-i18n="nav.ethos">Ethos</a>
+        <a href="#gallery" class="navbar-link" data-i18n="nav.ink">Ink</a>
+        <a href="#services" class="navbar-link" data-i18n="nav.disciplines">Disciplines</a>
+        <a href="#artists" class="navbar-link" data-i18n="nav.architects">Architects</a>
       </div>
-      <a href="#book" class="navbar-cta">Book Session</a>
+      <div class="navbar-right">
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language">
+          <span class="lang-option active" data-lang="en">EN</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-option" data-lang="fr">FR</span>
+        </button>
+        <a href="#book" class="navbar-cta" data-i18n="nav.book">Book Session</a>
+      </div>
     </div>
   </nav>
 
@@ -38,7 +45,7 @@
       <div class="hero-logo-wrap fade-in-scale">
         <img src="venom_logo_nobg.png" alt="Venom Tattoo Logo" class="hero-logo" />
       </div>
-      <p class="hero-eyebrow fade-in-up delay-1">Sri Lanka's Underground Tattoo Culture</p>
+      <p class="hero-eyebrow fade-in-up delay-1" data-i18n="hero.eyebrow">Sri Lanka's Underground Tattoo Culture</p>
       <h1 class="hero-title fade-in-scale delay-2">
         <span class="block silver-gradient-text">Venom</span>
         <span class="block silver-gradient-text">Tattoo</span>
@@ -46,12 +53,12 @@
       <div class="hero-cta-wrap fade-in-up delay-3">
         <a href="#book" class="hero-cta">
           <span class="hero-cta-bg"></span>
-          <span class="hero-cta-text">Surrender Your Skin</span>
+          <span class="hero-cta-text" data-i18n="hero.cta">Surrender Your Skin</span>
         </a>
       </div>
     </div>
     <div class="hero-scroll fade-in delay-4">
-      <span class="hero-scroll-label">Scroll</span>
+      <span class="hero-scroll-label" data-i18n="hero.scroll">Scroll</span>
       <div class="hero-scroll-line"></div>
     </div>
   </section>
@@ -62,14 +69,14 @@
       <div class="about-grid">
         <div class="about-text">
           <div class="reveal">
-            <h2 class="about-heading">
+            <h2 class="about-heading" data-i18n-html="about.heading">
               Not Gallery Decoration.<br />
               <span class="text-primary">Raw Power.</span>
             </h2>
           </div>
           <div class="reveal delay-2 about-copy">
-            <p>Venom Tattoo isn't for those who want safe, flash art. It's for people who want ink that commands attention. Born in the shadows of Sri Lanka's underground, we distill raw artistic energy into precise, permanent execution.</p>
-            <p>We believe in dangerous elegance. Controlled, meticulous darkness. Every piece we craft is a testament to the fact that beautiful things can have a venomous edge.</p>
+            <p data-i18n="about.p1">Venom Tattoo isn't for those who want safe, flash art. It's for people who want ink that commands attention. Born in the shadows of Sri Lanka's underground, we distill raw artistic energy into precise, permanent execution.</p>
+            <p data-i18n="about.p2">We believe in dangerous elegance. Controlled, meticulous darkness. Every piece we craft is a testament to the fact that beautiful things can have a venomous edge.</p>
           </div>
         </div>
         <div class="about-visual reveal">
@@ -91,67 +98,67 @@
     <div class="container">
       <div class="gallery-header reveal">
         <div>
-          <h2 class="section-heading">The <span class="text-primary">Venom</span></h2>
-          <p class="section-sub">Our portfolio. Visceral ink executed with lethal precision.</p>
+          <h2 class="section-heading" data-i18n-html="gallery.heading">The <span class="text-primary">Venom</span></h2>
+          <p class="section-sub" data-i18n="gallery.sub">Our portfolio. Visceral ink executed with lethal precision.</p>
         </div>
-        <a href="#book" class="text-link">Book a piece</a>
+        <a href="#book" class="text-link" data-i18n="gallery.book">Book a piece</a>
       </div>
 
       <div class="gallery-grid">
         <div class="gallery-item reveal">
-          <img src="tattoo-1-realism.jpg" alt="Black &amp; Grey Realism" />
+          <img src="tattoo-1-realism.jpg" alt="Black &amp; Grey Realism" data-i18n-alt="gallery.item1.title" />
           <div class="gallery-overlay">
-            <span class="gallery-style">Skull &amp; Raven</span>
-            <h3 class="gallery-title">Black &amp; Grey Realism</h3>
+            <span class="gallery-style" data-i18n="gallery.item1.style">Skull &amp; Raven</span>
+            <h3 class="gallery-title" data-i18n="gallery.item1.title">Black &amp; Grey Realism</h3>
           </div>
         </div>
         <div class="gallery-item reveal delay-1">
-          <img src="tattoo-2-fineline.jpg" alt="Fine Line" />
+          <img src="tattoo-2-fineline.jpg" alt="Fine Line" data-i18n-alt="gallery.item2.title" />
           <div class="gallery-overlay">
-            <span class="gallery-style">Snake &amp; Rose</span>
-            <h3 class="gallery-title">Fine Line</h3>
+            <span class="gallery-style" data-i18n="gallery.item2.style">Snake &amp; Rose</span>
+            <h3 class="gallery-title" data-i18n="gallery.item2.title">Fine Line</h3>
           </div>
         </div>
         <div class="gallery-item reveal delay-2">
-          <img src="tattoo-3-neotrad.jpg" alt="Neo-Traditional" />
+          <img src="tattoo-3-neotrad.jpg" alt="Neo-Traditional" data-i18n-alt="gallery.item3.title" />
           <div class="gallery-overlay">
-            <span class="gallery-style">Wolf Head</span>
-            <h3 class="gallery-title">Neo-Traditional</h3>
+            <span class="gallery-style" data-i18n="gallery.item3.style">Wolf Head</span>
+            <h3 class="gallery-title" data-i18n="gallery.item3.title">Neo-Traditional</h3>
           </div>
         </div>
         <div class="gallery-item reveal delay-3">
-          <img src="tattoo-4-japanese.jpg" alt="Japanese" />
+          <img src="tattoo-4-japanese.jpg" alt="Japanese" data-i18n-alt="gallery.item4.title" />
           <div class="gallery-overlay">
-            <span class="gallery-style">Hannya Mask</span>
-            <h3 class="gallery-title">Japanese</h3>
+            <span class="gallery-style" data-i18n="gallery.item4.style">Hannya Mask</span>
+            <h3 class="gallery-title" data-i18n="gallery.item4.title">Japanese</h3>
           </div>
         </div>
         <div class="gallery-item reveal">
-          <img src="tattoo-5-realism-2.jpg" alt="Black &amp; Grey Realism" />
+          <img src="tattoo-5-realism-2.jpg" alt="Black &amp; Grey Realism" data-i18n-alt="gallery.item5.title" />
           <div class="gallery-overlay">
-            <span class="gallery-style">Gothic Window</span>
-            <h3 class="gallery-title">Black &amp; Grey Realism</h3>
+            <span class="gallery-style" data-i18n="gallery.item5.style">Gothic Window</span>
+            <h3 class="gallery-title" data-i18n="gallery.item5.title">Black &amp; Grey Realism</h3>
           </div>
         </div>
         <div class="gallery-item reveal delay-1">
-          <img src="tattoo-6-fineline-2.jpg" alt="Fine Line" />
+          <img src="tattoo-6-fineline-2.jpg" alt="Fine Line" data-i18n-alt="gallery.item6.title" />
           <div class="gallery-overlay">
-            <span class="gallery-style">Dagger &amp; Heart</span>
-            <h3 class="gallery-title">Fine Line</h3>
+            <span class="gallery-style" data-i18n="gallery.item6.style">Dagger &amp; Heart</span>
+            <h3 class="gallery-title" data-i18n="gallery.item6.title">Fine Line</h3>
           </div>
         </div>
         <div class="gallery-item reveal delay-2">
-          <img src="tattoo-7-surrealism.jpg" alt="Dark Surrealism" />
+          <img src="tattoo-7-surrealism.jpg" alt="Dark Surrealism" data-i18n-alt="gallery.item7.title" />
           <div class="gallery-overlay">
-            <span class="gallery-style">Spider Lily</span>
-            <h3 class="gallery-title">Dark Surrealism</h3>
+            <span class="gallery-style" data-i18n="gallery.item7.style">Spider Lily</span>
+            <h3 class="gallery-title" data-i18n="gallery.item7.title">Dark Surrealism</h3>
           </div>
         </div>
         <div class="gallery-item reveal delay-3">
-          <img src="tattoo-8-blackwork.jpg" alt="Blackwork" />
+          <img src="tattoo-8-blackwork.jpg" alt="Blackwork" data-i18n-alt="gallery.item8.title" />
           <div class="gallery-overlay">
-            <span class="gallery-style">Geometric Mandala</span>
-            <h3 class="gallery-title">Blackwork</h3>
+            <span class="gallery-style" data-i18n="gallery.item8.style">Geometric Mandala</span>
+            <h3 class="gallery-title" data-i18n="gallery.item8.title">Blackwork</h3>
           </div>
         </div>
       </div>
@@ -162,7 +169,7 @@
   <section id="services" class="services noise-bg">
     <div class="container">
       <div class="services-header reveal">
-        <h2 class="section-heading">Our <span class="text-primary">Disciplines</span></h2>
+        <h2 class="section-heading" data-i18n-html="services.heading">Our <span class="text-primary">Disciplines</span></h2>
         <div class="section-divider"></div>
       </div>
 
@@ -171,56 +178,56 @@
           <div class="service-glow"></div>
           <div class="service-content">
             <span class="service-index">01</span>
-            <h3 class="service-title">Custom Tattoos</h3>
-            <p class="service-desc">Bespoke designs tailored to your anatomy and vision. We do not copy.</p>
+            <h3 class="service-title" data-i18n="service.1.title">Custom Tattoos</h3>
+            <p class="service-desc" data-i18n="service.1.desc">Bespoke designs tailored to your anatomy and vision. We do not copy.</p>
           </div>
         </div>
         <div class="service-card reveal delay-1">
           <div class="service-glow"></div>
           <div class="service-content">
             <span class="service-index">02</span>
-            <h3 class="service-title">Black &amp; Grey Realism</h3>
-            <p class="service-desc">Photorealistic textures, deep shadows, and masterful gradients.</p>
+            <h3 class="service-title" data-i18n="service.2.title">Black &amp; Grey Realism</h3>
+            <p class="service-desc" data-i18n="service.2.desc">Photorealistic textures, deep shadows, and masterful gradients.</p>
           </div>
         </div>
         <div class="service-card reveal delay-2">
           <div class="service-glow"></div>
           <div class="service-content">
             <span class="service-index">03</span>
-            <h3 class="service-title">Fine Line</h3>
-            <p class="service-desc">Micro-realism and elegant precision. Sharp, flawless, minimal.</p>
+            <h3 class="service-title" data-i18n="service.3.title">Fine Line</h3>
+            <p class="service-desc" data-i18n="service.3.desc">Micro-realism and elegant precision. Sharp, flawless, minimal.</p>
           </div>
         </div>
         <div class="service-card reveal">
           <div class="service-glow"></div>
           <div class="service-content">
             <span class="service-index">04</span>
-            <h3 class="service-title">Neo-Traditional</h3>
-            <p class="service-desc">Bold lines, solid black, and deep blood-red accents.</p>
+            <h3 class="service-title" data-i18n="service.4.title">Neo-Traditional</h3>
+            <p class="service-desc" data-i18n="service.4.desc">Bold lines, solid black, and deep blood-red accents.</p>
           </div>
         </div>
         <div class="service-card reveal delay-1">
           <div class="service-glow"></div>
           <div class="service-content">
             <span class="service-index">05</span>
-            <h3 class="service-title">Japanese Style</h3>
-            <p class="service-desc">Classic motifs with a high-contrast, modern dark edge.</p>
+            <h3 class="service-title" data-i18n="service.5.title">Japanese Style</h3>
+            <p class="service-desc" data-i18n="service.5.desc">Classic motifs with a high-contrast, modern dark edge.</p>
           </div>
         </div>
         <div class="service-card reveal delay-2">
           <div class="service-glow"></div>
           <div class="service-content">
             <span class="service-index">06</span>
-            <h3 class="service-title">Tattoo Touch-ups</h3>
-            <p class="service-desc">Breathing venom back into old, faded, or poorly executed ink.</p>
+            <h3 class="service-title" data-i18n="service.6.title">Tattoo Touch-ups</h3>
+            <p class="service-desc" data-i18n="service.6.desc">Breathing venom back into old, faded, or poorly executed ink.</p>
           </div>
         </div>
         <div class="service-card reveal">
           <div class="service-glow"></div>
           <div class="service-content">
             <span class="service-index">07</span>
-            <h3 class="service-title">Piercing</h3>
-            <p class="service-desc">Surgical precision. Titanium hardware. Perfect placement.</p>
+            <h3 class="service-title" data-i18n="service.7.title">Piercing</h3>
+            <p class="service-desc" data-i18n="service.7.desc">Surgical precision. Titanium hardware. Perfect placement.</p>
           </div>
         </div>
       </div>
@@ -231,8 +238,8 @@
   <section id="artists" class="artists noise-bg">
     <div class="container">
       <div class="artists-header reveal">
-        <h2 class="section-heading">The <span class="text-primary">Architects</span></h2>
-        <p class="section-sub center">The hands behind the venom. Masters of their craft, forging permanent art in blood and black ink.</p>
+        <h2 class="section-heading" data-i18n-html="artists.heading">The <span class="text-primary">Architects</span></h2>
+        <p class="section-sub center" data-i18n="artists.sub">The hands behind the venom. Masters of their craft, forging permanent art in blood and black ink.</p>
       </div>
 
       <div class="artists-grid">
@@ -243,12 +250,12 @@
             <div class="artist-info">
               <div class="artist-line"></div>
               <h3 class="artist-name">Kael</h3>
-              <p class="artist-role">Founder &amp; Lead Artist</p>
+              <p class="artist-role" data-i18n="artist.kael.role">Founder &amp; Lead Artist</p>
             </div>
           </div>
           <div class="artist-specialty">
-            <span class="artist-specialty-label">Specialty</span>
-            Black &amp; Grey Realism, Blackwork
+            <span class="artist-specialty-label" data-i18n="artists.specialty.label">Specialty</span>
+            <span data-i18n="artist.kael.specialty">Black &amp; Grey Realism, Blackwork</span>
           </div>
         </div>
 
@@ -259,12 +266,12 @@
             <div class="artist-info">
               <div class="artist-line"></div>
               <h3 class="artist-name">Nia</h3>
-              <p class="artist-role">Resident Artist</p>
+              <p class="artist-role" data-i18n="artist.nia.role">Resident Artist</p>
             </div>
           </div>
           <div class="artist-specialty">
-            <span class="artist-specialty-label">Specialty</span>
-            Fine Line, Dark Surrealism
+            <span class="artist-specialty-label" data-i18n="artists.specialty.label">Specialty</span>
+            <span data-i18n="artist.nia.specialty">Fine Line, Dark Surrealism</span>
           </div>
         </div>
       </div>
@@ -276,13 +283,13 @@
     <div class="testimonials-glow"></div>
     <div class="container">
       <div class="testimonials-header reveal">
-        <h2 class="section-heading faded">Blood <span class="text-white">&amp;</span> Ink</h2>
+        <h2 class="section-heading faded" data-i18n-html="testimonials.heading">Blood <span class="text-white">&amp;</span> Ink</h2>
       </div>
 
       <div class="testimonials-grid">
         <div class="testimonial-card reveal">
           <div class="testimonial-quote">&rdquo;</div>
-          <p class="testimonial-text">Kael understood exactly what I wanted before I even finished explaining it. The realism work on my forearm is beyond anything I imagined.</p>
+          <p class="testimonial-text" data-i18n="testimonial.1">Kael understood exactly what I wanted before I even finished explaining it. The realism work on my forearm is beyond anything I imagined.</p>
           <div class="testimonial-author">
             <div class="testimonial-line"></div>
             <span>Dilshan R.</span>
@@ -290,7 +297,7 @@
         </div>
         <div class="testimonial-card reveal delay-2">
           <div class="testimonial-quote">&rdquo;</div>
-          <p class="testimonial-text">The studio itself sets the tone the moment you walk in. Dark, precise, professional. Nia's fine line work healed perfectly.</p>
+          <p class="testimonial-text" data-i18n="testimonial.2">The studio itself sets the tone the moment you walk in. Dark, precise, professional. Nia's fine line work healed perfectly.</p>
           <div class="testimonial-author">
             <div class="testimonial-line"></div>
             <span>Amaya K.</span>
@@ -298,7 +305,7 @@
         </div>
         <div class="testimonial-card reveal delay-3">
           <div class="testimonial-quote">&rdquo;</div>
-          <p class="testimonial-text">Sri Lanka's best-kept secret. I've traveled for tattoos before, but Venom is on another level entirely.</p>
+          <p class="testimonial-text" data-i18n="testimonial.3">Sri Lanka's best-kept secret. I've traveled for tattoos before, but Venom is on another level entirely.</p>
           <div class="testimonial-author">
             <div class="testimonial-line"></div>
             <span>Ruwan P.</span>
@@ -312,8 +319,8 @@
   <section id="book" class="booking noise-bg">
     <div class="container container-narrow">
       <div class="booking-header reveal">
-        <h2 class="section-heading">Claim Your <span class="text-primary">Needle</span></h2>
-        <p class="section-sub center">Sessions are limited. We review every request. If your concept aligns with our dark aesthetic, we will contact you to solidify the details.</p>
+        <h2 class="section-heading" data-i18n-html="booking.heading">Claim Your <span class="text-primary">Needle</span></h2>
+        <p class="section-sub center" data-i18n="booking.sub">Sessions are limited. We review every request. If your concept aligns with our dark aesthetic, we will contact you to solidify the details.</p>
       </div>
 
       <div class="booking-form-wrap reveal delay-2">
@@ -325,24 +332,24 @@
         <form id="booking-form" class="booking-form">
           <div class="form-row">
             <div class="form-field">
-              <label for="name">Full Name</label>
+              <label for="name" data-i18n="form.name">Full Name</label>
               <input type="text" id="name" name="name" required placeholder="John Doe" />
             </div>
             <div class="form-field">
-              <label for="email">Email Address</label>
+              <label for="email" data-i18n="form.email">Email Address</label>
               <input type="email" id="email" name="email" required placeholder="john@example.com" />
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-field">
-              <label for="phone">WhatsApp / Phone Number</label>
+              <label for="phone" data-i18n="form.phone">WhatsApp / Phone Number</label>
               <input type="tel" id="phone" name="phone" required placeholder="+94 71 234 5678" />
             </div>
             <div class="form-field">
-              <label for="preferredArtist">Preferred Artist</label>
+              <label for="preferredArtist" data-i18n="form.artist">Preferred Artist</label>
               <select id="preferredArtist" name="preferredArtist">
-                <option value="">Any Artist</option>
+                <option value="" data-i18n="form.artist.any">Any Artist</option>
                 <option value="Kael">Kael</option>
                 <option value="Nia">Nia</option>
               </select>
@@ -351,20 +358,20 @@
 
           <div class="form-row">
             <div class="form-field">
-              <label for="preferredDate">Preferred Date (Approx)</label>
+              <label for="preferredDate" data-i18n="form.date">Preferred Date (Approx)</label>
               <input type="date" id="preferredDate" name="preferredDate" />
             </div>
           </div>
 
           <div class="form-field">
-            <label for="concept">Tattoo Concept / Placement</label>
-            <textarea id="concept" name="concept" required rows="4" placeholder="Describe your vision in detail..."></textarea>
+            <label for="concept" data-i18n="form.concept">Tattoo Concept / Placement</label>
+            <textarea id="concept" name="concept" required rows="4" placeholder="Describe your vision in detail..." data-i18n-placeholder="form.concept.placeholder"></textarea>
           </div>
 
           <div class="form-submit">
             <button type="submit" class="submit-btn">
               <span class="submit-btn-bg"></span>
-              <span class="submit-btn-text">Submit Request</span>
+              <span class="submit-btn-text" data-i18n="form.submit">Submit Request</span>
             </button>
           </div>
         </form>
@@ -375,8 +382,8 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
             </svg>
           </div>
-          <h3>Request Received</h3>
-          <p>The venom is in your veins now. We will review your concept and reach out within 48 hours.</p>
+          <h3 data-i18n="success.title">Request Received</h3>
+          <p data-i18n="success.text">The venom is in your veins now. We will review your concept and reach out within 48 hours.</p>
         </div>
       </div>
     </div>
@@ -388,7 +395,7 @@
       <div class="footer-top">
         <div class="footer-brand">
           <h3>Venom Tattoo</h3>
-          <p>Sri Lanka's Darkest Ink</p>
+          <p data-i18n="footer.tagline">Sri Lanka's Darkest Ink</p>
         </div>
         <div class="footer-links">
           <a href="https://instagram.com/venom_tattoo_lk" target="_blank" rel="noopener noreferrer">
@@ -398,8 +405,8 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; <span id="year"></span> Venom Tattoo Studio. All rights reserved.</p>
-        <p>Design by John Penayah</p>
+        <p>&copy; <span id="year"></span> <span data-i18n="footer.rights">Venom Tattoo Studio. All rights reserved.</span></p>
+        <p data-i18n="footer.design">Design by John Penayah</p>
       </div>
     </div>
   </footer>
